@@ -1,0 +1,6 @@
+docker run --rm -v $(pwd):/defs -w /defs/api/proto \
+  fullstorydev/grpcurl \
+  protoc --proto_path=. \
+  --go_out=. \
+  --go-grpc_out=. \
+  job_submission.proto

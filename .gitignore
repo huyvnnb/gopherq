@@ -1,0 +1,45 @@
+# Binaries
+/bin/
+/build/
+/out/
+
+# Vendor
+/vendor/
+
+# Go modules
+/go.sum
+/go.mod
+
+# IDE/editor files
+*.swp
+*.swo
+*.tmp
+*.idea/
+*.vscode/
+*.DS_Store
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# Test coverage
+coverage.out
+
+# Generated files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Proto generated files
+*.pb.go
+
+# Docker
+docker-compose.override.yml
+.env

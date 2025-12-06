@@ -1,0 +1,7 @@
+services:
+  proto-compiler:
+    image: fullstorydev/grpcurl
+    volumes:
+      - .:/defs
+    working_dir: /defs/api/proto
+    command: protoc --proto_path=. --go_out=. --go-grpc_out=. job_submission.proto

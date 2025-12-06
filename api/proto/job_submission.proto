@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package job_submission;
+
+option go_package = "gopherq/api/proto";
+
+service JobSubmitter {
+    rpc SubmitJob (SubmitJobRequest) returns (SubmitJobResponse);
+}
+
+message SubmitJobRequest {
+    string job_type = 1;
+    bytes payload = 2;
+    int32 priority = 3;
+}
+
+message SubmitJobResponse {
+    string job_id = 1;
+    string status_message = 2;
+}
